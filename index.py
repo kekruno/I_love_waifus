@@ -5,5 +5,8 @@ class student :
         self.name = name
 
 student1 = student(josh,3.1,business)
-print(student1.gpa)
+x = 0
+
+
+
     
