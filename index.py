@@ -6,7 +6,9 @@ class student :
 
 student1 = student(josh,3.1,business)
 x = 0
-
-
+if x == 0 :
+    x = x+1
+else : 
+    print("kuy")
 
     
